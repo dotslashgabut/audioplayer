@@ -1,4 +1,4 @@
-## Immersive Audio Player & Lyric Video Maker v2.4.3
+## Immersive Audio Player & Lyric Video Maker v2.4.4-fix
 
 GitHub Repo:
 https://github.com/dotslashgabut/immersive-audio-player-lyric-video-maker
